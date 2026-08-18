@@ -1,0 +1,25 @@
+<svg width="64" height="64" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logo-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <linearGradient id="logo-accent-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#logo-bg-grad)" />
+  <rect x="9" y="11" width="13" height="10" rx="2.5" fill="#ffffff" fill-opacity="0.2" />
+  <rect x="26" y="11" width="13" height="10" rx="2.5" fill="#ffffff" fill-opacity="0.35" />
+  <rect x="9" y="25" width="13" height="13" rx="2.5" fill="#ffffff" fill-opacity="0.35" />
+  <rect x="26" y="25" width="13" height="13" rx="2.5" fill="url(#logo-accent-grad)" fill-opacity="0.95" />
+  <path d="M15.5 21V25" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+  <path d="M22 16H26" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+  <path d="M32.5 21V25" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+  <path d="M22 31.5H26" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+  <path d="M24 7L38 13.5L24 20L10 13.5L24 7Z" fill="#ffffff" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round" />
+  <path d="M34 16V22.5C34 23.5 33 24 32 24" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+  <circle cx="32" cy="24.5" r="1.5" fill="#facc15" />
+</svg>
